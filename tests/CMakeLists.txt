@@ -8,3 +8,4 @@ function(aegis_add_test name)
 endfunction()
 
 aegis_add_test(test_version)
+aegis_add_test(test_vec2)
