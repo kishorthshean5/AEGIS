@@ -9,3 +9,4 @@ endfunction()
 
 aegis_add_test(test_version)
 aegis_add_test(test_vec2)
+aegis_add_test(test_angle)
