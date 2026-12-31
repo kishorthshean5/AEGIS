@@ -25,7 +25,8 @@ configure_file(
 add_library(aegis_core STATIC
     src/version.cpp
     src/math/vec2.cpp
-    src/math/angle.cpp)
+    src/math/angle.cpp
+    src/geometry/pose2d.cpp)
 
 target_include_directories(aegis_core PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/include
